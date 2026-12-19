@@ -1,67 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" fill="none">
   <defs>
-    <linearGradient id="hdBg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0A0A0B" />
-      <stop offset="55%" stop-color="#111113" />
-      <stop offset="100%" stop-color="#0D0D0F" />
+    <linearGradient id="hdBg" x1="0" y1="0" x2="1200" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0E10" />
+      <stop offset="60%" stop-color="#151412" />
+      <stop offset="100%" stop-color="#100F0D" />
     </linearGradient>
-    <radialGradient id="hdSheen" cx="76%" cy="22%" r="58%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.045" />
-      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0" />
+    <radialGradient id="hdWarm" cx="84%" cy="34%" r="52%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0E0E10" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="hdMetal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F4F4F5" />
-      <stop offset="60%" stop-color="#A1A1AA" />
-      <stop offset="100%" stop-color="#52525B" />
+    <linearGradient id="hdGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="55%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#CA8A04" />
     </linearGradient>
     <linearGradient id="hdRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#E4E4E7" stop-opacity="0" />
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.80" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
     </linearGradient>
   </defs>
 
   <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 58px; fill: #F4F4F5; letter-spacing: -1.8px; }
-    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 19px; fill: #A1A1AA; }
-    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 500; font-size: 12px; fill: #71717A; letter-spacing: 2px; }
-    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 400; font-size: 12px; fill: #D4D4D8; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 750; font-size: 58px; fill: #FAF8F2; letter-spacing: -1.8px; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 19px; fill: #B5AFA2; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; font-size: 12px; fill: #EAB308; letter-spacing: 2px; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 500; font-size: 12px; fill: #E7E2D5; }
+    .dot { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
   </style>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="14" fill="url(#hdBg)" stroke="#27272A" stroke-width="1.5" />
-  <rect x="1" y="1" width="1198" height="278" rx="13" fill="url(#hdSheen)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="262.5" rx="14" fill="url(#hdBg)" stroke="#2A2823" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="262" rx="13" fill="url(#hdWarm)" />
 
-  <!-- Subtle architectural corner mark -->
-  <line x1="68" y1="48" x2="180" y2="48" stroke="url(#hdRule)" stroke-width="1.2" />
+  <line x1="68" y1="48" x2="210" y2="48" stroke="url(#hdRule)" stroke-width="2" stroke-linecap="round" />
 
-  <!-- Minimalist typographic header -->
-  <text x="68" y="80" class="kicker">MOBILE  /  FULL-STACK  /  SYSTEMS</text>
-  <text x="66" y="148" class="title">DexTech<tspan fill="#71717A">V</tspan></text>
-  <text x="68" y="186" class="sub">Independent software engineer building calm, fast, production software.</text>
+  <text x="68" y="78" class="kicker">MOBILE  /  FULL-STACK  /  AI TOOLS</text>
+  <text x="66" y="144" class="title">DexTech<tspan fill="url(#hdGold)">V</tspan></text>
+  <text x="68" y="182" class="sub">Building calm, fast mobile apps, web platforms &amp; practical automation.</text>
 
-  <!-- Quiet monochrome tag row -->
-  <g transform="translate(68, 212)">
-    <rect x="0" y="0" width="122" height="28" rx="6" fill="#18181B" stroke="#27272A" />
-    <text x="61" y="18" text-anchor="middle" class="meta">React Native</text>
+  <g transform="translate(68, 204)">
+    <rect x="0" y="0" width="136" height="28" rx="6" fill="#1C1A16" stroke="#3B3526" />
+    <circle class="dot" cx="15" cy="14" r="3.5" fill="#FACC15" />
+    <text x="76" y="18" text-anchor="middle" class="meta">React Native</text>
 
-    <rect x="132" y="0" width="104" height="28" rx="6" fill="#18181B" stroke="#27272A" />
-    <text x="184" y="18" text-anchor="middle" class="meta">TypeScript</text>
+    <rect x="146" y="0" width="102" height="28" rx="6" fill="#1B1B1D" stroke="#2D2B26" />
+    <text x="197" y="18" text-anchor="middle" class="meta">TypeScript</text>
 
-    <rect x="246" y="0" width="96" height="28" rx="6" fill="#18181B" stroke="#27272A" />
-    <text x="294" y="18" text-anchor="middle" class="meta">Supabase</text>
+    <rect x="258" y="0" width="96" height="28" rx="6" fill="#1B1B1D" stroke="#2D2B26" />
+    <text x="306" y="18" text-anchor="middle" class="meta">Supabase</text>
 
-    <rect x="352" y="0" width="84" height="28" rx="6" fill="#18181B" stroke="#27272A" />
-    <text x="394" y="18" text-anchor="middle" class="meta">Python</text>
+    <rect x="364" y="0" width="84" height="28" rx="6" fill="#1B1B1D" stroke="#2D2B26" />
+    <text x="406" y="18" text-anchor="middle" class="meta">Python</text>
   </g>
 
-  <!-- Right-side understated brushed-silver monogram -->
-  <g transform="translate(944, 52)">
-    <rect x="0" y="0" width="176" height="176" rx="34" fill="#121214" stroke="#27272A" stroke-width="1.5" />
-    <path d="M 48 52 H 78 C 102 52 115 66 115 88 C 115 110 102 124 78 124 H 48 V 52 Z"
-          stroke="url(#hdMetal)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
-    <path d="M 76 70 L 97 109 L 125 60"
-          stroke="#121214" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M 76 70 L 97 109 L 125 60"
-          stroke="#F4F4F5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
-    <circle cx="131" cy="52" r="3.6" fill="#A1A1AA" />
+  <!-- Right-side signature D/V monogram with warm gold accent -->
+  <g transform="translate(946, 46)">
+    <rect x="0" y="0" width="172" height="172" rx="34" fill="#141310" stroke="#FACC15" stroke-opacity="0.28" stroke-width="1.5" />
+    <path d="M 46 50 H 76 C 100 50 113 64 113 86 C 113 108 100 122 76 122 H 46 V 50 Z"
+          stroke="#F4F1EA" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 74 68 L 95 107 L 123 58"
+          stroke="#141310" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 74 68 L 95 107 L 123 58"
+          stroke="url(#hdGold)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle class="dot" cx="129" cy="49" r="4" fill="#FDE047" />
   </g>
 </svg>

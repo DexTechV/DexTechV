@@ -8,59 +8,71 @@
 
 <br/>
 
-[![Followers](https://img.shields.io/github/followers/DexTechV?style=flat-square&logo=github&label=Followers&color=18181B&labelColor=09090B)](https://github.com/DexTechV?tab=followers)
-[![Stars](https://img.shields.io/github/stars/DexTechV?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=27272A&labelColor=09090B)](https://github.com/DexTechV?tab=repositories)
-![GitHub Education](https://img.shields.io/badge/Education-Verified-3F3F46?style=flat-square&logo=github&labelColor=09090B)
+<samp>
+  <a href="#projects">projects</a> &middot;
+  <a href="#stack">stack</a> &middot;
+  <a href="#activity">activity</a> &middot;
+  <a href="https://github.com/DexTechV?tab=repositories">repos</a> &middot;
+  <a href="https://github.com/DexTechV?tab=stars">stars</a>
+</samp>
 
 <br/><br/>
+
+[![Followers](https://img.shields.io/github/followers/DexTechV?style=flat-square&logo=github&label=followers&color=EAB308&labelColor=141310)](https://github.com/DexTechV?tab=followers)
+[![Stars](https://img.shields.io/github/stars/DexTechV?affiliations=OWNER&style=flat-square&logo=github&label=stars&color=CA8A04&labelColor=141310)](https://github.com/DexTechV?tab=repositories)
+![GitHub Education](https://img.shields.io/badge/education-verified-FACC15?style=flat-square&logo=github&logoColor=141310&labelColor=141310)
+
+</div>
+
+<br/>
+
+I build mobile apps, full-stack web tools, and small Python automations. Most of my time goes into React Native interfaces (especially Arabic/RTL layouts), Supabase backends, and shipping things that feel fast and calm to use.
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-  <img alt="DexTechV focus" src="./assets/terminal-dark.svg" width="100%">
+  <img alt="Current focus" src="./assets/terminal-dark.svg" width="100%">
 </picture>
 
-<br/><br/>
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
-  <img alt="Design, Build, Automate, Ship" src="./assets/pipeline.svg" width="100%">
-</picture>
+<h3 id="projects">Projects</h3>
 
+- **[react-native-liquid-glass-rtl](https://github.com/DexTechV/react-native-liquid-glass-rtl)** — Cross-platform Liquid and Frosted Glass surfaces for iOS 26+, Android, and Web, with RTL-safe helpers and Reduce Transparency fallbacks. `TypeScript` `Expo`
+- **[academic-portal-lms](https://github.com/DexTechV/academic-portal-lms)** — Multi-role education platform with analytics charts, session playback, bilingual AR/EN parent views, and PDF/Excel exports. `React` `Supabase`
+- **[gamified-lms-platform](https://github.com/DexTechV/gamified-lms-platform)** — Interactive learning web app with smooth scrolling, GSAP transitions, XP analytics, and an embedded PDF reader. `React` `GSAP` `Lenis`
+- **[voice-ai-reporting-app](https://github.com/DexTechV/voice-ai-reporting-app)** — Offline-first audio capture, speech-to-text transcription pipeline, local storage, and automated PDF reports. `React` `LocalForage` `jsPDF`
+- **[personal-ai-agent](https://github.com/DexTechV/personal-ai-agent)** — Modular Python agent setup for task planning, document generation, and quiet local workflow automation. `Python`
+- **[sheets-grade-portal](https://github.com/DexTechV/sheets-grade-portal)** — Lightweight grade lookup tool backed directly by Google Sheets for zero-backend hosting. `HTML` `JavaScript`
+- **[developer-portfolio](https://github.com/DexTechV/developer-portfolio)** — Minimal personal engineering portfolio site. `HTML` `CSS` `JavaScript`
+- **Khelwa** *(private)* — Arabic-first RTL quiet-time mobile app built for phones, tablets, and foldables. `React Native` `Expo` `TypeScript`
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg">
+    <img alt="Design, Build, Automate, Ship" src="./assets/pipeline.svg" width="100%">
+  </picture>
 </div>
 
 <br/>
 
-### Selected Work
-
-| Project | Summary | Stack |
-|---|---|---|
-| [**react-native-liquid-glass-rtl**](https://github.com/DexTechV/react-native-liquid-glass-rtl) | Open-source cross-platform Liquid & Frosted Glass component for iOS 26+, Android, and Web with RTL-safe helpers and Reduce Transparency fallbacks. | `React Native` `Expo` `TypeScript` `RTL` |
-| [**Academic Portal & LMS**](https://github.com/DexTechV/academic-portal-lms) | Full-stack multi-role education platform with analytics charts, session playback, assignment workflows, bilingual AR/EN parent dashboards, and PDF/Excel exports. | `React` `Supabase` `Chart.js` `SheetJS` `jsPDF` |
-| [**Gamified LMS Platform**](https://github.com/DexTechV/gamified-lms-platform) | Interactive learning web platform featuring smooth kinetic scrolling, choreographed GSAP transitions, XP progress analytics, and an embedded PDF reader. | `React` `Supabase` `GSAP` `Lenis` `PDF.js` |
-| [**Voice AI Reporting App**](https://github.com/DexTechV/voice-ai-reporting-app) | Offline-first web application combining browser audio capture, speech-to-text transcription pipelines, local persistence, and automated PDF reporting. | `React` `Supabase` `LocalForage` `jsPDF` |
-| [**Personal AI Agent**](https://github.com/DexTechV/personal-ai-agent) | Modular Python agent architecture for structured task planning, document generation, and local workflow automation. | `Python` `Agents` `Automation` |
-| [**Sheets Grade Portal**](https://github.com/DexTechV/sheets-grade-portal) | Lightweight student grade lookup web app synced directly with Google Sheets for zero-backend deployment. | `HTML` `JavaScript` |
-| [**Developer Portfolio**](https://github.com/DexTechV/developer-portfolio) | Minimalist personal engineering portfolio website. | `HTML` `CSS` `JavaScript` |
-| **Khelwa** *(Private)* | Cross-platform Arabic-first (RTL) quiet-time mobile app for iOS, Android, iPad, and foldable form factors. | `React Native` `Expo` `TypeScript` |
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
-
-### Stack
+<h3 id="stack">Stack</h3>
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=E4E4E7)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=E4E4E7)
-![React Native](https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=E4E4E7)
-![Expo](https://img.shields.io/badge/Expo-18181B?style=flat-square&logo=expo&logoColor=E4E4E7)
-![Supabase](https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=E4E4E7)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=E4E4E7)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=E4E4E7)
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=E4E4E7)
+![TypeScript](https://img.shields.io/badge/TypeScript-181714?style=flat-square&logo=typescript&logoColor=FACC15)
+![React](https://img.shields.io/badge/React-181714?style=flat-square&logo=react&logoColor=FACC15)
+![React Native](https://img.shields.io/badge/React_Native-181714?style=flat-square&logo=react&logoColor=FACC15)
+![Expo](https://img.shields.io/badge/Expo-181714?style=flat-square&logo=expo&logoColor=FDE047)
+![Supabase](https://img.shields.io/badge/Supabase-181714?style=flat-square&logo=supabase&logoColor=FACC15)
+![Python](https://img.shields.io/badge/Python-181714?style=flat-square&logo=python&logoColor=FDE047)
+![JavaScript](https://img.shields.io/badge/JavaScript-181714?style=flat-square&logo=javascript&logoColor=FACC15)
+![Git](https://img.shields.io/badge/Git-181714?style=flat-square&logo=git&logoColor=EAB308)
 
 </div>
 
@@ -70,20 +82,20 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-### Activity
+<h3 id="activity">Activity</h3>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&icon_color=A1A1AA&text_color=D4D4D8&ring_color=71717A" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=FAFAFA&title_color=09090B&icon_color=52525B&text_color=27272A&ring_color=A1A1AA" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&icon_color=A1A1AA&text_color=D4D4D8" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=111113&title_color=FACC15&icon_color=EAB308&text_color=E7E2D5&ring_color=FDE047" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=FBF9F2&title_color=B45309&icon_color=CA8A04&text_color=292524&ring_color=D97706" />
+  <img height="156" src="https://github-readme-stats.vercel.app/api?username=DexTechV&show_icons=true&hide_border=true&bg_color=111113&title_color=FACC15&icon_color=EAB308&text_color=E7E2D5&ring_color=FDE047" alt="GitHub Stats" />
 </picture>
 &nbsp;&nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&text_color=D4D4D8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=FAFAFA&title_color=09090B&text_color=27272A" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=F4F4F5&text_color=D4D4D8" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=111113&title_color=FACC15&text_color=E7E2D5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=FBF9F2&title_color=B45309&text_color=292524" />
+  <img height="156" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=111113&title_color=FACC15&text_color=E7E2D5" alt="Top Languages" />
 </picture>
 
 <br/><br/>
