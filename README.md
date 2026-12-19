@@ -36,6 +36,7 @@
 
 | Project | Summary | Stack |
 |---|---|---|
+| [**react-native-liquid-glass-rtl**](https://github.com/DexTechV/react-native-liquid-glass-rtl) | Open-source cross-platform Liquid & Frosted Glass component for iOS 26+, Android, and Web with RTL-safe helpers and Reduce Transparency fallbacks. | `React Native` `Expo` `TypeScript` `RTL` |
 | [**Academic Portal & LMS**](https://github.com/DexTechV/academic-portal-lms) | Full-stack multi-role education platform with analytics charts, session playback, assignment workflows, bilingual AR/EN parent dashboards, and PDF/Excel exports. | `React` `Supabase` `Chart.js` `SheetJS` `jsPDF` |
 | [**Gamified LMS Platform**](https://github.com/DexTechV/gamified-lms-platform) | Interactive learning web platform featuring smooth kinetic scrolling, choreographed GSAP transitions, XP progress analytics, and an embedded PDF reader. | `React` `Supabase` `GSAP` `Lenis` `PDF.js` |
 | [**Voice AI Reporting App**](https://github.com/DexTechV/voice-ai-reporting-app) | Offline-first web application combining browser audio capture, speech-to-text transcription pipelines, local persistence, and automated PDF reporting. | `React` `Supabase` `LocalForage` `jsPDF` |
