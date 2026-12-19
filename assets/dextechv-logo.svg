@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="accent" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="52%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0F1A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded obsidian squircle canvas -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)" />
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)" />
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" stroke="url(#accent)" stroke-opacity="0.34" stroke-width="2" />
+
+  <!-- Subtle precision corner ticks -->
+  <path d="M 42 54 V 42 H 54" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 214 202 V 214 H 202" stroke="#C084FC" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Geometric D + V Monogram ("DexTechV") -->
+  <!-- Outer architectural hex shield frame -->
+  <path d="M 128 54 L 190 89.5 V 166.5 L 128 202 L 66 166.5 V 89.5 Z" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2" />
+
+  <!-- Crisp left pillar + D curve -->
+  <path d="M 86 84 H 120 C 150 84 166 102 166 128 C 166 154 150 172 120 172 H 86 V 84 Z"
+        stroke="url(#accent)" stroke-width="15" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Sharp terminal chevron / V cut cutting diagonally through center -->
+  <path d="M 118 106 L 146 152 L 178 96"
+        stroke="#F8FAFC" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Accent spark dot representing compiled precision -->
+  <circle cx="182" cy="84" r="6" fill="#38BDF8" />
+</svg>
