@@ -1,89 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
   <defs>
-    <linearGradient id="hdBg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070A12" />
-      <stop offset="52%" stop-color="#0D1322" />
-      <stop offset="100%" stop-color="#090C16" />
+    <linearGradient id="hdBg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0A0B" />
+      <stop offset="55%" stop-color="#111113" />
+      <stop offset="100%" stop-color="#0D0D0F" />
     </linearGradient>
-    <radialGradient id="hdGlow1" cx="22%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#070A12" stop-opacity="0" />
+    <radialGradient id="hdSheen" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.045" />
+      <stop offset="100%" stop-color="#0A0A0B" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="hdGlow2" cx="84%" cy="72%" r="46%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.20" />
-      <stop offset="100%" stop-color="#070A12" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="hdAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#C084FC" />
+    <linearGradient id="hdMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F4F5" />
+      <stop offset="60%" stop-color="#A1A1AA" />
+      <stop offset="100%" stop-color="#52525B" />
     </linearGradient>
-    <linearGradient id="hdIcon" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="55%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#C084FC" />
+    <linearGradient id="hdRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#E4E4E7" stop-opacity="0" />
     </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
-    </pattern>
   </defs>
 
   <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 62px; fill: #F8FAFC; letter-spacing: -1.5px; }
-    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 21px; fill: #CBD5E1; }
-    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; font-size: 13px; fill: #38BDF8; letter-spacing: 2.2px; }
-    .pillTxt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; font-size: 12.5px; fill: #E2E8F0; }
-    .pulse { animation: pulse 4.2s ease-in-out infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 0.75; } 50% { opacity: 1; } }
-    .drift { animation: drift 16s linear infinite; }
-    @keyframes drift { 0% { transform: translateX(0px); } 100% { transform: translateX(-44px); } }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 58px; fill: #F4F4F5; letter-spacing: -1.8px; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-weight: 400; font-size: 19px; fill: #A1A1AA; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 500; font-size: 12px; fill: #71717A; letter-spacing: 2px; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 400; font-size: 12px; fill: #D4D4D8; }
   </style>
 
-  <!-- Canvas -->
-  <rect x="0" y="0" width="1200" height="310" rx="22" fill="url(#hdBg)" />
-  <rect x="0" y="0" width="1200" height="310" rx="22" fill="url(#hdGlow1)" />
-  <rect x="0" y="0" width="1200" height="310" rx="22" fill="url(#hdGlow2)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="14" fill="url(#hdBg)" stroke="#27272A" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="278" rx="13" fill="url(#hdSheen)" />
 
-  <!-- Subtle scrolling architectural grid -->
-  <g class="drift">
-    <rect x="-44" y="0" width="1288" height="310" fill="url(#grid)" />
+  <!-- Subtle architectural corner mark -->
+  <line x1="68" y1="48" x2="180" y2="48" stroke="url(#hdRule)" stroke-width="1.2" />
+
+  <!-- Minimalist typographic header -->
+  <text x="68" y="80" class="kicker">MOBILE  /  FULL-STACK  /  SYSTEMS</text>
+  <text x="66" y="148" class="title">DexTech<tspan fill="#71717A">V</tspan></text>
+  <text x="68" y="186" class="sub">Independent software engineer building calm, fast, production software.</text>
+
+  <!-- Quiet monochrome tag row -->
+  <g transform="translate(68, 212)">
+    <rect x="0" y="0" width="122" height="28" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="61" y="18" text-anchor="middle" class="meta">React Native</text>
+
+    <rect x="132" y="0" width="104" height="28" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="184" y="18" text-anchor="middle" class="meta">TypeScript</text>
+
+    <rect x="246" y="0" width="96" height="28" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="294" y="18" text-anchor="middle" class="meta">Supabase</text>
+
+    <rect x="352" y="0" width="84" height="28" rx="6" fill="#18181B" stroke="#27272A" />
+    <text x="394" y="18" text-anchor="middle" class="meta">Python</text>
   </g>
 
-  <!-- Outer hairline border -->
-  <rect x="1" y="1" width="1198" height="308" rx="21" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" />
-
-  <!-- Top accent line -->
-  <rect x="64" y="0" width="220" height="3" rx="1.5" fill="url(#hdAccent)" />
-
-  <!-- Right-side giant subtle monogram emblem -->
-  <g transform="translate(886, 48)" opacity="0.96">
-    <rect x="0" y="0" width="214" height="214" rx="48" fill="#0E1526" stroke="url(#hdIcon)" stroke-opacity="0.45" stroke-width="2" />
-    <path d="M 107 34 L 164 67 V 147 L 107 180 L 50 147 V 67 Z" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.8" />
-    <path d="M 67 64 H 100 C 128 64 143 81 143 107 C 143 133 128 150 100 150 H 67 V 64 Z"
-          stroke="url(#hdIcon)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
-    <path d="M 97 86 L 123 129 L 154 76"
-          stroke="#F8FAFC" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" />
-    <circle class="pulse" cx="158" cy="64" r="5.5" fill="#38BDF8" />
-  </g>
-
-  <!-- Left typography block -->
-  <text x="68" y="88" class="kicker">SOFTWARE ENGINEER  •  FULL-STACK  •  MOBILE &amp; AI</text>
-  <text x="66" y="162" class="title">DexTech<tspan fill="url(#hdAccent)">V</tspan></text>
-  <text x="68" y="206" class="sub">Turning ambitious ideas into fast, calm, production-grade software.</text>
-
-  <!-- Minimal capability pills -->
-  <g transform="translate(68, 232)">
-    <rect x="0" y="0" width="152" height="32" rx="16" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.34" />
-    <circle class="pulse" cx="18" cy="16" r="4" fill="#38BDF8" />
-    <text x="30" y="20.5" class="pillTxt">React Native</text>
-
-    <rect x="166" y="0" width="134" height="32" rx="16" fill="#818CF8" fill-opacity="0.10" stroke="#818CF8" stroke-opacity="0.34" />
-    <text x="188" y="20.5" class="pillTxt">TypeScript</text>
-
-    <rect x="314" y="0" width="118" height="32" rx="16" fill="#C084FC" fill-opacity="0.10" stroke="#C084FC" stroke-opacity="0.34" />
-    <text x="339" y="20.5" class="pillTxt">Supabase</text>
-
-    <rect x="446" y="0" width="102" height="32" rx="16" fill="#F8FAFC" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16" />
-    <text x="472" y="20.5" class="pillTxt">Python</text>
+  <!-- Right-side understated brushed-silver monogram -->
+  <g transform="translate(944, 52)">
+    <rect x="0" y="0" width="176" height="176" rx="34" fill="#121214" stroke="#27272A" stroke-width="1.5" />
+    <path d="M 48 52 H 78 C 102 52 115 66 115 88 C 115 110 102 124 78 124 H 48 V 52 Z"
+          stroke="url(#hdMetal)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 76 70 L 97 109 L 125 60"
+          stroke="#121214" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 76 70 L 97 109 L 125 60"
+          stroke="#F4F4F5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="131" cy="52" r="3.6" fill="#A1A1AA" />
   </g>
 </svg>
