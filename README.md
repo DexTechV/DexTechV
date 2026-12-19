@@ -8,17 +8,17 @@
 
 <br/>
 
-[![GitHub Followers](https://img.shields.io/github/followers/DexTechV?style=flat-square&logo=github&label=Followers&color=0F172A&labelColor=020617)](https://github.com/DexTechV?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/DexTechV?affiliations=OWNER&style=flat-square&logo=github&label=Total%20Stars&color=4F46E5&labelColor=020617)](https://github.com/DexTechV?tab=repositories)
-![GitHub Education](https://img.shields.io/badge/GitHub%20Education-Verified-0284C7?style=flat-square&logo=github&labelColor=020617)
-![Open to Collaborate](https://img.shields.io/badge/Open%20Source-Building-9333EA?style=flat-square&labelColor=020617)
+[![Followers](https://img.shields.io/github/followers/DexTechV?style=flat-square&logo=github&label=Followers&color=0F172A&labelColor=020617)](https://github.com/DexTechV?tab=followers)
+[![Stars](https://img.shields.io/github/stars/DexTechV?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=4F46E5&labelColor=020617)](https://github.com/DexTechV?tab=repositories)
+![Education](https://img.shields.io/badge/GitHub%20Education-Verified-0284C7?style=flat-square&logo=github&labelColor=020617)
+![Status](https://img.shields.io/badge/Focus-Mobile%20%26%20Full--Stack-9333EA?style=flat-square&labelColor=020617)
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
-  <img alt="DexTechV terminal intro" src="./assets/terminal-dark.svg" width="100%">
+  <img alt="DexTechV terminal overview" src="./assets/terminal-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
@@ -29,52 +29,19 @@
 
 <br/>
 
-### Featured Engineering Work
+### Selected Work
 
-> Public showcases highlighting real architecture, craft, and cross-domain execution — zero client names displayed.
+Public repositories anonymized where applicable to highlight software architecture, performance, and execution.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/DexTechV/khelwa">Khelwa (<code>خلوة</code>)</a> — Flagship</h4>
-      <p>Calm, screen-free quiet-time mobile app built Arabic-first (full RTL/LTR parity) for iPhone, Android, iPad, and modern foldables with adaptive glass surfaces and custom animated onboarding.</p>
-      <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>RTL</code> <code>SVG</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎓 <a href="https://github.com/DexTechV/academic-portal-lms">Academic Portal &amp; LMS</a></h4>
-      <p>Full-stack multi-role education platform featuring student analytics charts, recorded session playback, assignment workflows, bilingual AR/EN parent dashboards, and PDF/Excel exports.</p>
-      <code>React</code> <code>Supabase</code> <code>Chart.js</code> <code>SheetJS</code> <code>jsPDF</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🕹️ <a href="https://github.com/DexTechV/gamified-lms-platform">Gamified LMS Platform</a></h4>
-      <p>Interactive learning web platform engineered with smooth kinetic scrolling, choreographed GSAP transitions, progress dashboards, and an embedded PDF reader.</p>
-      <code>React</code> <code>Supabase</code> <code>GSAP</code> <code>Lenis</code> <code>PDF.js</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎙️ <a href="https://github.com/DexTechV/voice-ai-reporting-app">Voice AI Reporting App</a></h4>
-      <p>Offline-first web app with direct browser audio capture, speech-to-text transcription pipeline, client-side local persistence, and automated multi-format PDF reporting.</p>
-      <code>React</code> <code>Supabase</code> <code>LocalForage</code> <code>jsPDF</code> <code>Speech AI</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/DexTechV/personal-ai-agent">Personal AI Agent</a></h4>
-      <p>Modular Python autonomous agent architecture designed for structured task planning, document generation, and local developer workflow automation.</p>
-      <code>Python</code> <code>AI Agents</code> <code>Automation</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/DexTechV/sheets-grade-portal">Sheets Grade Portal</a></h4>
-      <p>Lightweight, instant student grade lookup web app synced directly with Google Sheets for zero-backend deployments.</p>
-      <code>HTML</code> <code>JavaScript</code> <code>Google Sheets</code>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/DexTechV/developer-portfolio"><b>🌐 Explore Developer Portfolio →</b></a>
-</p>
+| Project | Summary | Stack |
+|---|---|---|
+| [**Academic Portal & LMS**](https://github.com/DexTechV/academic-portal-lms) | Full-stack multi-role education platform featuring student analytics, session playback, assignment workflows, bilingual AR/EN parent dashboards, and automated PDF/Excel exports. | `React` `Supabase` `Chart.js` `SheetJS` `jsPDF` |
+| [**Gamified LMS Platform**](https://github.com/DexTechV/gamified-lms-platform) | Interactive learning web platform engineered with smooth kinetic scrolling, choreographed motion transitions, progress analytics, and an embedded PDF reader. | `React` `Supabase` `GSAP` `Lenis` `PDF.js` |
+| [**Voice AI Reporting App**](https://github.com/DexTechV/voice-ai-reporting-app) | Offline-first web application combining browser audio capture, speech-to-text transcription pipelines, local persistence, and automated PDF reporting. | `React` `Supabase` `LocalForage` `jsPDF` |
+| [**Personal AI Agent**](https://github.com/DexTechV/personal-ai-agent) | Modular Python autonomous agent architecture built for structured task planning, document generation, and local workflow automation. | `Python` `AI Agents` `Automation` |
+| [**Sheets Grade Portal**](https://github.com/DexTechV/sheets-grade-portal) | Lightweight student grade lookup web app synced directly with Google Sheets for zero-backend deployment. | `HTML` `JavaScript` `Google Sheets` |
+| [**Developer Portfolio**](https://github.com/DexTechV/developer-portfolio) | Minimalist personal engineering portfolio and creative showcase website. | `HTML` `CSS` `JavaScript` |
+| **Khelwa** *(Private — in development)* | Cross-platform Arabic-first (RTL) quiet-time mobile app built for iOS, Android, iPad, and foldable form factors with adaptive glass surfaces and custom animated onboarding. | `React Native` `Expo` `TypeScript` `RTL` |
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" alt="" />
@@ -101,7 +68,7 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-### GitHub Analytics
+### Activity & Metrics
 
 <div align="center">
 
@@ -117,7 +84,7 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DexTechV&layout=compact&hide_border=true&bg_color=0B0F1A&title_color=38BDF8&text_color=E2E8F0" alt="DexTechV Top Languages" />
 </picture>
 
-<br/>
+<br/><br/>
 
 <!-- Auto-updated daily via .github/workflows/snake.yml -->
 <picture>
@@ -128,6 +95,6 @@
 
 <br/>
 
-<sub>If any project inspires you or saves you time, drop a ⭐ — it helps others discover the work.</sub>
+<sub>If you find any repository useful, consider starring it to support continued development.</sub>
 
 </div>
